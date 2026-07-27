@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说长期记忆"
+  short_description: "维护百万字小说设定、人物状态、时间线、伏笔与跨任务创作连续性"
+  default_prompt: "Use $novel-memory to retrieve continuity context and update the novel memory after writing this chapter."
